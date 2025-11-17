@@ -1,0 +1,660 @@
+{
+  "iceCreams": [
+    {
+      "id": "ic001",
+      "name": "Very Berry Strawberry",
+      "category": "iceCream",
+      "description": "달콤한 딸기 아이스크림",
+      "image": "🍓",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic002",
+      "name": "Chocolate",
+      "category": "iceCream",
+      "description": "진한 초콜릿 아이스크림",
+      "image": "🍫",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic003",
+      "name": "Mint Chocolate Chip",
+      "category": "iceCream",
+      "description": "상큼한 민트와 초콜릿 칩",
+      "image": "🍃",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic004",
+      "name": "Vanilla",
+      "category": "iceCream",
+      "description": "클래식 바닐라 아이스크림",
+      "image": "🍦",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic005",
+      "name": "Green Tea",
+      "category": "iceCream",
+      "description": "진한 녹차 아이스크림",
+      "image": "🍵",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic006",
+      "name": "Rainbow Sherbet",
+      "category": "iceCream",
+      "description": "상큼한 레인보우 셔벗",
+      "image": "🌈",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic007",
+      "name": "Cookies and Cream",
+      "category": "iceCream",
+      "description": "쿠키가 들어간 크림 아이스크림",
+      "image": "🍪",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic008",
+      "name": "Pralines and Cream",
+      "category": "iceCream",
+      "description": "프랄린과 크림의 조화",
+      "image": "🥜",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic009",
+      "name": "Peanut Butter and Chocolate",
+      "category": "iceCream",
+      "description": "땅콩버터와 초콜릿",
+      "image": "🥜",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic010",
+      "name": "Cherries Jubilee",
+      "category": "iceCream",
+      "description": "체리가 들어간 아이스크림",
+      "image": "🍒",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic011",
+      "name": "Cotton Candy",
+      "category": "iceCream",
+      "description": "솜사탕 맛 아이스크림",
+      "image": "🍬",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic012",
+      "name": "Gold Medal Ribbon",
+      "category": "iceCream",
+      "description": "초콜릿과 바닐라의 조화",
+      "image": "🥇",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic013",
+      "name": "Jamoca Almond Fudge",
+      "category": "iceCream",
+      "description": "커피와 아몬드 퍼지",
+      "image": "☕",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic014",
+      "name": "Pistachio Almond",
+      "category": "iceCream",
+      "description": "피스타치오와 아몬드",
+      "image": "🌰",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic015",
+      "name": "Rocky Road",
+      "category": "iceCream",
+      "description": "초콜릿, 마시멜로, 견과류",
+      "image": "🏔️",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic016",
+      "name": "Rum Raisin",
+      "category": "iceCream",
+      "description": "럼 레이진 아이스크림",
+      "image": "🍇",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic017",
+      "name": "Banana Split",
+      "category": "iceCream",
+      "description": "바나나 스플릿 맛",
+      "image": "🍌",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic018",
+      "name": "Mango Tango",
+      "category": "iceCream",
+      "description": "상큼한 망고 아이스크림",
+      "image": "🥭",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic019",
+      "name": "Blueberry Cheesecake",
+      "category": "iceCream",
+      "description": "블루베리 치즈케이크",
+      "image": "🫐",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic020",
+      "name": "Tiramisu",
+      "category": "iceCream",
+      "description": "티라미수 아이스크림",
+      "image": "🍰",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic021",
+      "name": "Coconut",
+      "category": "iceCream",
+      "description": "코코넛 아이스크림",
+      "image": "🥥",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic022",
+      "name": "Lemon Sorbet",
+      "category": "iceCream",
+      "description": "상큼한 레몬 소르베",
+      "image": "🍋",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic023",
+      "name": "Peach",
+      "category": "iceCream",
+      "description": "복숭아 아이스크림",
+      "image": "🍑",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic024",
+      "name": "Caramel Ribbon",
+      "category": "iceCream",
+      "description": "카라멜 리본 아이스크림",
+      "image": "🍮",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic025",
+      "name": "Maple Walnut",
+      "category": "iceCream",
+      "description": "메이플 월넛",
+      "image": "🍁",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic026",
+      "name": "Espresso",
+      "category": "iceCream",
+      "description": "진한 에스프레소 아이스크림",
+      "image": "☕",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic027",
+      "name": "Butterscotch",
+      "category": "iceCream",
+      "description": "버터스카치 아이스크림",
+      "image": "🍯",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic028",
+      "name": "Black Forest",
+      "category": "iceCream",
+      "description": "블랙 포레스트 케이크 맛",
+      "image": "🌲",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic029",
+      "name": "Oreo Cookies",
+      "category": "iceCream",
+      "description": "오레오 쿠키 아이스크림",
+      "image": "🍪",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic030",
+      "name": "Strawberry Cheesecake",
+      "category": "iceCream",
+      "description": "딸기 치즈케이크",
+      "image": "🍓",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    },
+    {
+      "id": "ic031",
+      "name": "Nutty Coconut",
+      "category": "iceCream",
+      "description": "코코넛과 견과류",
+      "image": "🥥",
+      "prices": {
+        "single": 3500,
+        "double": 5500,
+        "pint": 8900,
+        "quarter": 16900,
+        "halfGallon": 32900
+      }
+    }
+  ],
+  "cakes": [
+    {
+      "id": "ck001",
+      "name": "Love Pops 케이크",
+      "category": "cake",
+      "description": "하트 모양의 사랑스러운 케이크",
+      "image": "💝",
+      "price": 35000,
+      "size": "1호"
+    },
+    {
+      "id": "ck002",
+      "name": "쿠키 앤 크림 케이크",
+      "category": "cake",
+      "description": "오레오 쿠키와 크림의 조화",
+      "image": "🍪",
+      "price": 32000,
+      "size": "1호"
+    },
+    {
+      "id": "ck003",
+      "name": "초콜릿 무스 케이크",
+      "category": "cake",
+      "description": "진한 초콜릿 무스",
+      "image": "🍫",
+      "price": 38000,
+      "size": "1호"
+    },
+    {
+      "id": "ck004",
+      "name": "레인보우 케이크",
+      "category": "cake",
+      "description": "7가지 컬러의 레인보우 케이크",
+      "image": "🌈",
+      "price": 42000,
+      "size": "1호"
+    },
+    {
+      "id": "ck005",
+      "name": "민트 초코 케이크",
+      "category": "cake",
+      "description": "상큼한 민트와 초콜릿",
+      "image": "🍃",
+      "price": 36000,
+      "size": "1호"
+    },
+    {
+      "id": "ck006",
+      "name": "딸기 생크림 케이크",
+      "category": "cake",
+      "description": "신선한 딸기와 생크림",
+      "image": "🍓",
+      "price": 39000,
+      "size": "1호"
+    },
+    {
+      "id": "ck007",
+      "name": "티라미수 케이크",
+      "category": "cake",
+      "description": "이탈리안 티라미수",
+      "image": "🍰",
+      "price": 40000,
+      "size": "1호"
+    },
+    {
+      "id": "ck008",
+      "name": "녹차 케이크",
+      "category": "cake",
+      "description": "진한 녹차 맛 케이크",
+      "image": "🍵",
+      "price": 37000,
+      "size": "1호"
+    }
+  ],
+  "drinks": [
+    {
+      "id": "dr001",
+      "name": "바닐라 쉐이크",
+      "category": "drink",
+      "description": "부드러운 바닐라 쉐이크",
+      "image": "🥤",
+      "price": 5500
+    },
+    {
+      "id": "dr002",
+      "name": "초콜릿 쉐이크",
+      "category": "drink",
+      "description": "진한 초콜릿 쉐이크",
+      "image": "🥤",
+      "price": 5500
+    },
+    {
+      "id": "dr003",
+      "name": "딸기 쉐이크",
+      "category": "drink",
+      "description": "상큼한 딸기 쉐이크",
+      "image": "🥤",
+      "price": 5500
+    },
+    {
+      "id": "dr004",
+      "name": "녹차 쉐이크",
+      "category": "drink",
+      "description": "녹차 쉐이크",
+      "image": "🥤",
+      "price": 5900
+    },
+    {
+      "id": "dr005",
+      "name": "민트 초코 쉐이크",
+      "category": "drink",
+      "description": "민트 초코 쉐이크",
+      "image": "🥤",
+      "price": 5900
+    },
+    {
+      "id": "dr006",
+      "name": "커피 쉐이크",
+      "category": "drink",
+      "description": "커피 쉐이크",
+      "image": "🥤",
+      "price": 5900
+    }
+  ],
+  "toppings": [
+    {
+      "id": "tp001",
+      "name": "초코칩",
+      "category": "topping",
+      "description": "초콜릿 칩 토핑",
+      "image": "🍫",
+      "price": 500
+    },
+    {
+      "id": "tp002",
+      "name": "아몬드",
+      "category": "topping",
+      "description": "고소한 아몬드",
+      "image": "🌰",
+      "price": 500
+    },
+    {
+      "id": "tp003",
+      "name": "마시멜로",
+      "category": "topping",
+      "description": "부드러운 마시멜로",
+      "image": "☁️",
+      "price": 500
+    },
+    {
+      "id": "tp004",
+      "name": "체리",
+      "category": "topping",
+      "description": "달콤한 체리",
+      "image": "🍒",
+      "price": 800
+    },
+    {
+      "id": "tp005",
+      "name": "캬라멜 시럽",
+      "category": "topping",
+      "description": "달콤한 캬라멜",
+      "image": "🍮",
+      "price": 700
+    },
+    {
+      "id": "tp006",
+      "name": "초코 시럽",
+      "category": "topping",
+      "description": "진한 초콜릿 시럽",
+      "image": "🍫",
+      "price": 700
+    },
+    {
+      "id": "tp007",
+      "name": "딸기 시럽",
+      "category": "topping",
+      "description": "상큼한 딸기 시럽",
+      "image": "🍓",
+      "price": 700
+    },
+    {
+      "id": "tp008",
+      "name": "오레오 쿠키",
+      "category": "topping",
+      "description": "오레오 쿠키 크럼블",
+      "image": "🍪",
+      "price": 1000
+    },
+    {
+      "id": "tp009",
+      "name": "브라우니",
+      "category": "topping",
+      "description": "초콜릿 브라우니",
+      "image": "🍫",
+      "price": 1200
+    },
+    {
+      "id": "tp010",
+      "name": "휘핑크림",
+      "category": "topping",
+      "description": "부드러운 휘핑크림",
+      "image": "🍦",
+      "price": 800
+    },
+    {
+      "id": "tp011",
+      "name": "땅콩버터",
+      "category": "topping",
+      "description": "고소한 땅콩버터",
+      "image": "🥜",
+      "price": 900
+    },
+    {
+      "id": "tp012",
+      "name": "레인보우 스프링클",
+      "category": "topping",
+      "description": "컬러풀한 스프링클",
+      "image": "🌈",
+      "price": 600
+    }
+  ]
+}

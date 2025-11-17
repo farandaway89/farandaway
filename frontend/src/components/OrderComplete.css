@@ -1,0 +1,251 @@
+.order-complete-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.order-complete-content {
+  background: white;
+  border-radius: 20px;
+  padding: 50px 40px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Success Animation */
+.success-animation {
+  margin-bottom: 30px;
+}
+
+.checkmark {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #FF1493 0%, #FF69B4 100%);
+  color: white;
+  font-size: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  box-shadow: 0 8px 24px rgba(255, 20, 147, 0.4);
+  animation: checkmarkPop 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes checkmarkPop {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.complete-title {
+  font-size: 32px;
+  color: #FF1493;
+  margin-bottom: 40px;
+  font-weight: bold;
+  animation: fadeInUp 0.6s ease-out 0.3s both;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Order Info */
+.order-info {
+  animation: fadeInUp 0.6s ease-out 0.5s both;
+}
+
+.order-number-section {
+  background: linear-gradient(135deg, #FFF0F7 0%, #FFE5F0 100%);
+  padding: 30px;
+  border-radius: 15px;
+  border: 3px solid #FF69B4;
+  margin-bottom: 25px;
+}
+
+.order-number-label {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.order-number {
+  font-size: 36px;
+  font-weight: bold;
+  color: #FF1493;
+  letter-spacing: 2px;
+  font-family: 'Courier New', monospace;
+  margin: 0;
+}
+
+.order-details {
+  background: #FFF0F7;
+  padding: 25px;
+  border-radius: 15px;
+  border: 2px solid #FFE5F0;
+  margin-bottom: 25px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  font-size: 16px;
+  color: #666;
+}
+
+.detail-row:not(:last-child) {
+  border-bottom: 2px solid #FFE5F0;
+}
+
+.detail-row .amount {
+  font-size: 22px;
+  font-weight: bold;
+  color: #FF1493;
+}
+
+/* Pickup Notice */
+.pickup-notice {
+  background: linear-gradient(135deg, #FF1493 0%, #FF69B4 100%);
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 16px rgba(255, 20, 147, 0.3);
+}
+
+.notice-icon {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+.pickup-notice h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.pickup-notice p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 8px 0;
+  opacity: 0.95;
+}
+
+/* Complete Actions */
+.complete-actions {
+  margin-bottom: 30px;
+  animation: fadeInUp 0.6s ease-out 0.7s both;
+}
+
+.new-order-button {
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(135deg, #FF1493 0%, #FF69B4 100%);
+  color: white;
+  border-radius: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  min-height: 60px;
+  box-shadow: 0 4px 12px rgba(255, 20, 147, 0.3);
+  transition: all 0.3s ease;
+}
+
+.new-order-button:hover {
+  background: linear-gradient(135deg, #E01080 0%, #FF1493 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 20, 147, 0.4);
+}
+
+/* Thank You */
+.thank-you {
+  animation: fadeInUp 0.6s ease-out 0.9s both;
+}
+
+.thank-you p {
+  font-size: 18px;
+  color: #FF69B4;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+/* No Order */
+.no-order {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.no-order h2 {
+  color: #FF1493;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.no-order button {
+  background: linear-gradient(135deg, #FF1493 0%, #FF69B4 100%);
+  color: white;
+  padding: 15px 40px;
+  border-radius: 25px;
+  font-size: 18px;
+  font-weight: bold;
+  min-height: 50px;
+  box-shadow: 0 4px 12px rgba(255, 20, 147, 0.3);
+}
+
+.no-order button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 20, 147, 0.4);
+}
+
+@media (max-width: 768px) {
+  .order-complete-content {
+    padding: 30px 20px;
+  }
+
+  .checkmark {
+    width: 80px;
+    height: 80px;
+    font-size: 50px;
+  }
+
+  .complete-title {
+    font-size: 24px;
+  }
+
+  .order-number {
+    font-size: 28px;
+  }
+
+  .pickup-notice {
+    padding: 20px;
+  }
+
+  .pickup-notice h3 {
+    font-size: 18px;
+  }
+
+  .pickup-notice p {
+    font-size: 14px;
+  }
+
+  .new-order-button {
+    font-size: 18px;
+  }
+}

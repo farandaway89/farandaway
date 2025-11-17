@@ -1,0 +1,141 @@
+.menu-item {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  border: 3px solid transparent;
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(255, 20, 147, 0.3);
+  border-color: #FF69B4;
+}
+
+.item-image {
+  font-size: 80px;
+  text-align: center;
+  padding: 30px;
+  background: linear-gradient(135deg, #FFF0F7 0%, #FFE5F0 100%);
+  border-bottom: 3px solid #FF69B4;
+}
+
+.item-info {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.item-name {
+  font-size: 18px;
+  font-weight: bold;
+  color: #FF1493;
+  margin: 0;
+}
+
+.item-description {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+  margin: 0;
+  flex: 1;
+}
+
+.item-price,
+.price-range {
+  font-size: 20px;
+  font-weight: bold;
+  color: #FF1493;
+}
+
+/* Size Selector */
+.size-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 12px;
+  background: #FFF0F7;
+  border-radius: 12px;
+  border: 2px solid #FF69B4;
+}
+
+.size-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: white;
+  border: 2px solid #FF69B4;
+  border-radius: 10px;
+  font-size: 14px;
+  min-height: 44px;
+  transition: all 0.2s ease;
+}
+
+.size-option:hover {
+  background: linear-gradient(135deg, #FF1493 0%, #FF69B4 100%);
+  color: white;
+  transform: scale(1.02);
+}
+
+.size-label {
+  font-weight: 600;
+}
+
+.size-price {
+  font-weight: bold;
+}
+
+/* Add to Cart Button */
+.add-to-cart-button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #FF1493 0%, #FF69B4 100%);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 12px;
+  min-height: 48px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(255, 20, 147, 0.3);
+}
+
+.add-to-cart-button:hover {
+  background: linear-gradient(135deg, #E01080 0%, #FF1493 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(255, 20, 147, 0.4);
+}
+
+.add-to-cart-button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .item-image {
+    font-size: 60px;
+    padding: 20px;
+  }
+
+  .item-info {
+    padding: 15px;
+  }
+
+  .item-name {
+    font-size: 16px;
+  }
+
+  .item-description {
+    font-size: 13px;
+  }
+
+  .item-price,
+  .price-range {
+    font-size: 18px;
+  }
+}
